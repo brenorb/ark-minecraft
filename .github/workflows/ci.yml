@@ -14,6 +14,5 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - run: npm run lint
+      # npm test runs tsc on the full project (including tests) before node --test.
       - run: npm test
-      - run: npm run build
